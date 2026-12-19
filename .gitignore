@@ -1,0 +1,5 @@
+node_modules/
+.eslintcache
+
+# Node wallets and chains from `pnpm start <name>`
+nodes/

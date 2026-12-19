@@ -1,0 +1,53 @@
+{
+	"name": "iamnapo-chain",
+	"version": "0.1.0",
+	"private": true,
+	"description": "A minimum-effort implementation of a blockchain, in Node.js.",
+	"keywords": [
+		"blockchain",
+		"cryptocurrency",
+		"proof-of-work",
+		"mining",
+		"wallet",
+		"transactions",
+		"educational"
+	],
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/iamnapo/iamnapo-chain.git"
+	},
+	"homepage": "https://github.com/iamnapo/iamnapo-chain#readme",
+	"bugs": "https://github.com/iamnapo/iamnapo-chain/issues",
+	"author": "Napoleon-Christos Oikonomou <Napoleonoikon@gmail.com> (https://iamnapo.me)",
+	"type": "module",
+	"engines": {
+		"node": ">=26"
+	},
+	"devEngines": {
+		"packageManager": {
+			"name": "pnpm",
+			"version": "12.29.0"
+		},
+		"runtime": {
+			"name": "node",
+			"version": ">=26"
+		}
+	},
+	"scripts": {
+		"dev": "node --watch iamnapo-chain.ts",
+		"lint": "eslint --cache",
+		"start": "node iamnapo-chain.ts",
+		"test": "pnpm lint && tsc && node --test"
+	},
+	"prettier": "@iamnapo/prettier-config",
+	"devDependencies": {
+		"@iamnapo/prettier-config": "^3.0.0",
+		"@iamnapo/tsconfig": "^9.0.0",
+		"@types/node": "^26.6.12",
+		"eslint": "^10.17.0",
+		"eslint-config-iamnapo": "^46.0.0",
+		"prettier": "^3.10.3",
+		"typescript": "^6.0.3"
+	}
+}
